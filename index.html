@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gender Selection Page</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root{
+  --pink:#ff007f;
+  --orange:#ff5c00;
+  --dark:rgba(0,0,0,.6);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+
+html,body{
+  width:100%;
+  height:100%;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(to top,rgba(0,0,0,.9),rgba(0,0,0,.5));
+  z-index:-1;
+}
+
+.badge-box{
+  position:fixed;
+  top:10px;
+  right:10px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.badge{
+  background:var(--orange);
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:12px;
+  animation:bounce 2s infinite;
+}
+
+.container{
+  max-width:500px;
+  margin:auto;
+  padding:20px;
+  margin-top:35vh;
+}
+
+.card{
+  background:var(--dark);
+  border-radius:15px;
+  padding:20px;
+  text-align:center;
+  animation:fadeUp 1s ease;
+}
+
+.card h2{
+  margin-bottom:20px;
+}
+
+.buttons{
+  display:flex;
+  gap:15px;
+}
+
+.buttons a{
+  flex:1;
+  text-decoration:none;
+}
+
+.buttons button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:30px;
+  font-size:16px;
+  font-weight:bold;
+  color:#fff;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.yes{background:var(--pink)}
+.no{background:var(--orange)}
+
+.buttons button:hover{
+  transform:translateY(-4px);
+}
+
+.comments{
+  background:var(--dark);
+  margin-top:20px;
+  padding:15px;
+  border-radius:15px;
+  max-height:35vh;
+  overflow-y:auto;
+}
+
+.stats{
+  display:flex;
+  gap:15px;
+  font-size:13px;
+  margin-bottom:10px;
+}
+
+.stats i{color:var(--pink)}
+
+.comment{
+  display:flex;
+  gap:10px;
+  margin-bottom:12px;
+}
+
+.comment img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.name{font-weight:bold;color:#ffcc00;font-size:14px}
+.time{font-size:11px;color:#ccc}
+.text{font-size:13px;margin:4px 0}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+}
+
+@media(max-width:600px){
+  .buttons{flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+  <source src="https://ik.imagekit.io/igoug1fj1q/1.mp4" type="video/mp4">
+</video>
+<div class="overlay"></div>
+
+<div class="badge-box">
+  <div class="badge">269 girls found</div>
+  <div class="badge">544K views</div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Are You Over 18+</h2>
+    <div class="buttons">
+      <a href="https://www.blisterlngdates.com/?utm_source=da57dc555e50572d&s1=74105&s2=2065907&s3=bedjo8&click_id=CUPACUPS&ban=other&j1=1">
+        <button class="yes">Yes </button>
+      </a>
+      <a href="https://www.blisterlngdates.com/?utm_source=da57dc555e50572d&s1=74105&s2=2065907&s3=bedjo8&click_id=CUPACUPS&ban=other&j1=1">
+        <button class="no">No</button>
+      </a>
+    </div>
+  </div>
+
+  <div class="comments">
+    <div class="stats">
+      <span><i class="fa fa-heart"></i> 1.537</span>
+      <span><i class="fa fa-comment"></i> 234</span>
+      <span><i class="fa fa-eye"></i> 544K</span>
+    </div>
+
+    <div class="comment">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg">
+      <div>
+        <div class="name">Andi_23</div>
+        <div class="time">Yesterday at 08:13</div>
+        <div class="text">Cool site! I recommend it to everyone!</div>
+      </div>
+    </div>
+
+    <div class="comment">
+      <img src="https://randomuser.me/api/portraits/women/45.jpg">
+      <div>
+        <div class="name">Salsa</div>
+        <div class="time">Yesterday at 11:13</div>
+        <div class="text">Finally a dating site that actually works. No bots found so far!</div>
+      </div>
+    </div>
+ <script>
+        // Menambahkan efek interaktif pada tombol
+        document.querySelectorAll('.gender-buttons button').forEach(button => {
+            button.addEventListener('click', function() {
+                this.style.opacity = '0.8';
+                setTimeout(() => {
+                    this.style.opacity = '1';
+                }, 200);
+            });
+        });
+        
+        // Mengarahkan semua klik ke URL yang sama
+        document.querySelectorAll('.gender-buttons a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Optional: Tambahkan efek loading atau tracking di sini
+                console.log('Redirecting to the target URL');
+            });
+        });
+    </script>
+  </div>
+</div>
+
+</body>
+</html>
